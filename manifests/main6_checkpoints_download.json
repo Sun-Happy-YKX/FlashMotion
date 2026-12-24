@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "repo_id": "yangkaixing/FlashMotion-models",
+  "repo_type": "model",
+  "private": false,
+  "stage_root": "/safe/FlashMotion-models",
+  "files": [
+    {
+      "path": "t2m/t2m_adain_selection_8000ep_20260923/adain_selection/checkpoints/step-0100100.pt",
+      "local_path": "t2m/t2m_adain_selection_8000ep_20260923/adain_selection/checkpoints/step-0100100.pt",
+      "sha256": "d1f5848ca560c7812566abef413d1f532e3652f44030af4388ef3447a5932846",
+      "bytes": 1643267191
+    },
+    {
+      "path": "t2m/t2m_adain_selection_8000ep_20260923/adain_selection/checkpoints/step-0081900.pt",
+      "local_path": "t2m/t2m_adain_selection_8000ep_20260923/adain_selection/checkpoints/step-0081900.pt",
+      "sha256": "43cecbb482982352754364706ee14932812a22da70606fc1ec412c4663e19c9d",
+      "bytes": 1643267191
+    },
+    {
+      "path": "s2g/full55_r2/epoch_01500.pt",
+      "local_path": "s2g/full55_r2/epoch_01500.pt",
+      "sha256": "6834c61dc355ebb740d58edfb7649c9cf26dcb6401c72b4be25423f5b278c002",
+      "bytes": 265879503
+    },
+    {
+      "path": "s2g/full55_r2/epoch_03200.pt",
+      "local_path": "s2g/full55_r2/epoch_03200.pt",
+      "sha256": "a6f5dcfab53dace000485ef475b1e714c21c5441209ef3343326d43befda2c2b",
+      "bytes": 265879503
+    },
+    {
+      "path": "m2d/genre/train-2250.pt",
+      "local_path": "m2d/genre/train-2250.pt",
+      "sha256": "b6f3860cc9c3a5ce8d62bbe419fa50f145654a30af5cffdedc94461285f483e7",
+      "bytes": 1320466345
+    },
+    {
+      "path": "m2d/genre/train-2100.pt",
+      "local_path": "m2d/genre/train-2100.pt",
+      "sha256": "83ef84e3455fd12b1fccce5fcce21e8443208ad223eacd2f450d08614b45bcf2",
+      "bytes": 1320466345
+    }
+  ]
+}
